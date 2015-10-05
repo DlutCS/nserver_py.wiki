@@ -1,7 +1,7 @@
 Welcome to the nserver_py wiki!
 目录
 
-- Models
+- [Models](https://github.com/DlutCS/nserver_py/wiki/Models)
 
-- JSON API
+- [JSON API](https://github.com/DlutCS/nserver_py/wiki/JSON-API)
 
